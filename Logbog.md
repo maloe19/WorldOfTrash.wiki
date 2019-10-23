@@ -100,7 +100,8 @@ Hoved FN mål 13
 
 
 # Møde d. 22/10/2019 
-Specificering: Opbygning(hvor mange rum, hvilke rum, hvad skal der være i rummene)
-Overblik over rummene ud fra default koden(hvor de ligger fra hinanden, hvad de skal være)
-Karakteren: evner (gå, opsamle(begrænset), smide)
-Overordnet: Game-elementer(score, info, begrænsning for at spillet bliver mere udfordrende(eksempel: spille længde/tid), leaderboard)
+* Specificering: Opbygning(hvor mange rum, hvilke rum, hvad skal der være i rummene)
+* Overblik over rummene ud fra default koden(hvor de ligger fra hinanden, hvad de skal være)
+* Karakteren: evner (gå, opsamle(begrænset), smide)
+* Overordnet: Game-elementer(score, info, begrænsning for at spillet bliver mere udfordrende(eksempel: spille længde/tid), 
+  leaderboard)
