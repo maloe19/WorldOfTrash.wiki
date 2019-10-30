@@ -105,3 +105,28 @@ Hoved FN mål 13
 * Karakteren: evner (gå, opsamle(begrænset), smide)
 * Overordnet: Game-elementer(score, info, begrænsning for at spillet bliver mere udfordrende(eksempel: spille længde/tid), 
   leaderboard)
+
+
+
+
+# Møde d. 29/10/2019
+## Møde: Alle fremmødt
+## Før vejledermøde:
+* Github-kommando:
+    - For at hente ned første gang: git clone (link) navnet på gitten
+    - For at hente ned andre gange: git pull
+    - For at gemme: git commit -am (“citat/tekst”)
+    - For at uploade ens ændringer: git push
+* Fortsættelse med udarbejdning af 1. Iteration kode: 
+    - Lavet ny klasse(Navn: MainGame)
+    - Tilføjet nyt rum(Navn: street)
+    - Laver ny intro
+    - -Tænker på nye: Implementeringer: search(kommando), item/skrald(array-list), pick-up(kommando), inventory, skralde- spande(i recycling-room), points(ved item/skrald)
+         + Nyt vi lærte i dag /*....*/
+
+# Vejledermøde:
+* Forklarer vores krise med at få implementeret et arraylist med tre typer skrald i hvert rum
+* Råder os til at have noget arv med
+
+# Efter vejledermødet:
+* Implementerede kommandoen search og gjorde den funktionel ved også at tilføje skrald items i array-lister i rummene 
