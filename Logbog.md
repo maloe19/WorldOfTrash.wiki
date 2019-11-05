@@ -130,3 +130,36 @@ Hoved FN mål 13
 
 # Efter vejledermødet:
 * Implementerede kommandoen search og gjorde den funktionel ved også at tilføje skrald items i array-lister i rummene 
+
+
+
+
+# Møde d. 05-11-2019
+## Møde: Alle fremmødt
+## Før vejledermøde:
+* Fremvisning af hjemmearbejde:
+    -Færdiggørelsen af pickup-kommandoen
+    -3 nye metoder i inventory-klassen
+    -Ny intro: med navn indskrivelsen
+* Ændring i inventory-klassen
+* Tanker om manglende kode: skralde-spande, begrænsning af inventory(koble inventory til trash), point-system
+* Sekundære tanker: highscore, udfordring/forhindring
+* Efter at implementere alt det nye, blev der testet
+* Begyndelsen på kobling af inventory til trash
+
+## Vejledermøde:
+* Spørger om hjælp til vores begrænsning af bagpack
+* Giver en ide om arv, via udfordring/forhindring eller typer af skrald
+* Hjælper os med en delay på vores intro
+
+## Efter vejledermøde:
+* Indfører delay i introen
+* Gør sådan at man ikke kan pickup alting
+* Der laves oversigt over skrald-typer til de forskellige skraldespande
+* Laver 4 nye klasser til de 4 forskellige skralde typer (glas, metal, pap, plastic)
+* Laver array-list for alle skralde typer
+
+
+
+
+
