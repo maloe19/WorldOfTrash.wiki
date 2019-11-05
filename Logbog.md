@@ -138,9 +138,9 @@ Hoved FN mål 13
 ## Møde: Alle fremmødt
 ## Før vejledermøde:
 * Fremvisning af hjemmearbejde:
-    -Færdiggørelsen af pickup-kommandoen
-    -3 nye metoder i inventory-klassen
-    -Ny intro: med navn indskrivelsen
+    - Færdiggørelsen af pickup-kommandoen
+    - 3 nye metoder i inventory-klassen
+    - Ny intro: med navn indskrivelsen
 * Ændring i inventory-klassen
 * Tanker om manglende kode: skralde-spande, begrænsning af inventory(koble inventory til trash), point-system
 * Sekundære tanker: highscore, udfordring/forhindring
