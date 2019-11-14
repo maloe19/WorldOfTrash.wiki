@@ -162,4 +162,17 @@ Hoved FN mål 13
 
 
 
+# Møde d. 12-11-2019
+## Møde: Alle fremmødt
+## Før vejledermøde/midtvejsseminar:
+* Noter
+    - Hvor lang tid vare spillet
+    - Mangel på udfordring 
+    - Kigge på generisk
 
+## Vejledermøder(under midtvejsseminar): 
+* Der bliver hjælper os med generisk arv
+* Der blev også hjulpet med at putte vores bins ind i recycle-room
+
+## Efter vejledermøde: 
+* arbejder videre med hjælpen vi fik fra vejledermødet 
