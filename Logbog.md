@@ -175,4 +175,4 @@ Hoved FN mål 13
 * Der blev også hjulpet med at putte vores bins ind i recycle-room
 
 ## Efter vejledermøde: 
-* arbejder videre med hjælpen vi fik fra vejledermødet 
+* Arbejder videre med hjælpen vi fik fra vejledermødet 
