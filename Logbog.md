@@ -176,3 +176,37 @@ Hoved FN mål 13
 
 ## Efter vejledermøde: 
 * Arbejder videre med hjælpen vi fik fra vejledermødet 
+
+
+
+
+# Møde d. 19-11-2019
+## Møde: Alle fremmødt
+## Før vejledermøde:
+* Ser på JavaFX
+* Arbejder lidt med UML
+* Rapport
+
+## Vejledermøder:
+* Vejleder giver feedback på foreløbig rapport og det kode-baseret spil
+* Der stilles spørgsmål vedrørende rapport
+
+## Efter vejledermøde:
+* Arbejder videre på rapporten
+
+
+
+
+# Møde d. 26-11-2019
+## Møde: Alle fremmødt
+## Før vejledermøde:
+* Får JavaFX til at virke på alles computere
+* Gennemgår hinandens udkast af tildelte afsnit i rapporten 
+* Viser hinandens udkast af tildelte afsnit i rapporten 
+
+## Vejledermøde:
+* Fortæller om hvad der er lavet i “før vejledermøde”
+* Spørgsmål om bilag i rapport
+
+## Efter vejledermøde:
+* Begynder på JavaFX Scene builder
