@@ -210,3 +210,31 @@ Hoved FN mål 13
 
 ## Efter vejledermøde:
 * Begynder på JavaFX Scene builder
+
+
+
+
+# Møde d. 03-12-2019
+## Møde: Alle fremmødt(der var ikke vejledermøde, da vejlederen havde hold i ryggen)
+-Prøver at koble det tekstbaseret spil med JavaFX Scene builder
+-Prøver at få GUI og CLI til at køre samtidig
+
+
+
+
+# Møde d. 10-12-2019
+## Møde: Alle fremmødt
+Før vejledermøde:
+-Taler om hvad der mangler
+-Prøver at få implementeret skiftende baggrund
+
+Vejledermøde:
+-Fortæller hvad der er prøvet på, for eksempel skiftende baggrund
+-Fortæller også hvad der er blevet tænkt, altså det manglende
+-Der bliver hjulpet med problemet omkring de skiftende baggrunde
+-Vejleder viser hvordan man gør console global
+
+Efter vejlederøde:
+-Arbejder videre med den hjælp vejlederen gav på den globale console og struktur af pane
+-Alle labelse skal sættes til at tilføje til inventory
+-skiftende billede oprettet i outside
