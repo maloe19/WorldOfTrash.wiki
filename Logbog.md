@@ -216,25 +216,41 @@ Hoved FN mål 13
 
 # Møde d. 03-12-2019
 ## Møde: Alle fremmødt(der var ikke vejledermøde, da vejlederen havde hold i ryggen)
--Prøver at koble det tekstbaseret spil med JavaFX Scene builder
--Prøver at få GUI og CLI til at køre samtidig
+* Prøver at koble det tekstbaseret spil med JavaFX Scene builder
+* Prøver at få GUI og CLI til at køre samtidig
 
 
 
 
 # Møde d. 10-12-2019
 ## Møde: Alle fremmødt
-Før vejledermøde:
--Taler om hvad der mangler
--Prøver at få implementeret skiftende baggrund
+## Før vejledermøde:
+* Taler om hvad der mangler
+* Prøver at få implementeret skiftende baggrund
 
-Vejledermøde:
--Fortæller hvad der er prøvet på, for eksempel skiftende baggrund
--Fortæller også hvad der er blevet tænkt, altså det manglende
--Der bliver hjulpet med problemet omkring de skiftende baggrunde
--Vejleder viser hvordan man gør console global
+## Vejledermøde:
+* Fortæller hvad der er prøvet på, for eksempel skiftende baggrund
+* Fortæller også hvad der er blevet tænkt, altså det manglende
+* Der bliver hjulpet med problemet omkring de skiftende baggrunde
+* Vejleder viser hvordan man gør console global
 
-Efter vejlederøde:
--Arbejder videre med den hjælp vejlederen gav på den globale console og struktur af pane
--Alle labelse skal sættes til at tilføje til inventory
--skiftende billede oprettet i outside
+## Efter vejlederøde:
+* Arbejder videre med den hjælp vejlederen gav på den globale console og struktur af pane
+* Alle labelse skal sættes til at tilføje til inventory
+* Skiftende billede oprettet i outside
+
+
+
+
+# Møde d. 10-12-2019
+## Møde: Alle fremmødt
+## Før vejledermøde:
+* Gennemgår de forhenværende udgivne lektier af rapporten
+* Forberede spørgsmål om rapporten til vejlederen til vejledermødet
+* Laver konklusion-afsnittet i rapporten
+
+## Vejledermøder:
+* Fortæller hvad der er foregået og hvad der er blevet lavet siden sidste vejledermøde
+
+## Efter vejledermøde:
+* Arbejder videre på rapporten, specielt diskussion
